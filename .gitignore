@@ -1,0 +1,146 @@
+# ==========================================
+# SPRING BOOT BACKEND FILES
+# ==========================================
+
+# Maven build directory
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Gradle build directory
+build/
+.gradle/
+
+# Compiled class files
+*.class
+
+# JAR/WAR files
+*.jar
+*.war
+*.ear
+
+# Log files
+*.log
+logs/
+
+# Spring Boot specific
+application-dev.properties
+application-prod.properties
+application-local.properties
+
+# ==========================================
+# REACT FRONTEND FILES (Patient + Admin)
+# ==========================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+frontend/node_modules/
+admin/node_modules/
+
+# Production build
+dist/
+dist-ssr/
+build/
+**/build/
+**/dist/
+
+# Testing
+coverage/
+.nyc_output/
+
+# React environment variables - LOCAL OVERRIDES ONLY
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# IDE & EDITOR FILES
+# ==========================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+*.launch
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+
+# NetBeans
+nbproject/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ==========================================
+# TEMPORARY & CACHE FILES
+# ==========================================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.cache/
+.eslintcache
+.stylelintcache
+
+# ==========================================
+# CLOUDINARY & UPLOAD FILES
+# ==========================================
+
+uploads/
+temp-uploads/
+
+# ==========================================
+# MISC
+# ==========================================
+
+.spring-boot-devtools.properties
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+test-results/
+*.report
+*.orig
